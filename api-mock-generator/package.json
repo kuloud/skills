@@ -1,0 +1,23 @@
+{
+  "name": "api-mock-generator",
+  "version": "1.0.0",
+  "description": "Generate mock API responses based on OpenAPI/Swagger specifications",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "openapi-types": "^12.1.3",
+    "openapi-mock": "^0.5.1",
+    "js-yaml": "^4.1.0"
+  },
+  "keywords": [
+    "api",
+    "mock",
+    "openapi",
+    "swagger",
+    "development"
+  ],
+  "author": "kuloud",
+  "license": "MIT"
+}
